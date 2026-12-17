@@ -1,4 +1,4 @@
-# Lucas Musumeci
+# MUSUMECI Lucas
 
 **5th-year student at Polytech Montpellier — Electronics and Industrial IT**
 
