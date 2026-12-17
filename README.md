@@ -11,7 +11,7 @@ My projects bring together robotics, control, computer vision, and embedded soft
 - **[7-DoF KUKA LWR](https://github.com/lucasmusumeci/7Dof_KUKA_LWR)** — Julia kinematics and redundancy-aware control, including inverse kinematics and null-space avoidance.
 - **[ESP32-S3 Secure Embedded System](https://github.com/lucasmusumeci/ESP32-Secure-OTA-BLE-Project)** — secure boot, flash and NVS encryption, and OTA firmware updates.
 - **[6-DoF Robotis-H Manipulator](https://github.com/lucasmusumeci/6DoF_Robotis-H_Manipulator)** — Julia modelling and control with CoppeliaSim simulation.
-- **[Eurobot Ball Tracking](https://github.com/lucasmusumeci/ball_tracking)** — Python/OpenCV color-based ball tracking in video.
+- **[Ball Tracking with OpenCV](https://github.com/lucasmusumeci/ball_tracking)** — Python/OpenCV color-based ball tracking in video.
 
 ## Browse by area
 
